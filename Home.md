@@ -16,6 +16,22 @@
 
 [缠中说禅，这位神秘的禅（缠）者到底是谁？他又是怎样的一个人？](https://zhuanlan.zhihu.com/p/440256239)
 
+[昆明，美丽的甸尾村！](https://www.zhihu.com/zvideo/1579535500481601536)
+
+[昆明，美丽的野鸭湖！](https://www.zhihu.com/zvideo/1469012224065249280)
+
+[佛说救度，有时候不度，正是一度……](https://www.zhihu.com/zvideo/1444029940300218368)
+
+[【天道】与【天幕红尘】涉及精深佛法，丁、叶二人谁境界更高？](https://www.zhihu.com/zvideo/1442313909793910784)
+
+[情缘为谁？](https://www.zhihu.com/zvideo/1440351867688095745)
+
+[祈为回眸遇心人](https://www.zhihu.com/zvideo/1438309190922567680)
+
+[空山心清静，空心山清净……](https://www.zhihu.com/zvideo/1438082647372926976)
+
+
+
 [《蜗居》里海藻选择错了吗？](https://www.zhihu.com/question/24445144/answer/3130839762)
 
 [电视剧【天道】丁元英是如何评价郑建时，该怎么理解？](https://www.zhihu.com/question/609218210/answer/3101838536)
